@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<!-- saved from url=(0091)https://cdpn.io/cpe/boomboom/index.html?key=index.html-229d442c-9eff-5eb5-8c02-82ca7c5cc722 -->
+<html lang="en" class=""><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  
+  <title>CodePen Demo</title>
+
+  <meta name="robots" content="noindex">
+
+  <link rel="shortcut icon" type="image/x-icon" href="https://cpwebassets.codepen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4e06c77743096d55480f33.ico">
+  <link rel="mask-icon" href="https://cpwebassets.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4c94b8af2f191c09eb0d601762b1.svg" color="#111">
+  <link rel="canonical" href="https://codepen.io/Kuzhen-Larn/pen/WbRKxVQ">
+
+  
+  
+<link rel="stylesheet" href="./normalize-5.0.0.min.css">
+
+  <style id="INLINE_PEN_STYLESHEET_ID">
+    /* Базові скидання та змінні */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background-color: #0f172a; /* Темно-синій сучасний фон */
+  color: #f8fafc;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Header */
+.main-header {
+  background-color: #1e293b;
+  border-bottom: 1px solid #334155;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #f97316;
+}
+
+.nav-links a {
+  color: #94a3b8;
+  text-decoration: none;
+  margin-left: 24px;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #f97316;
+}
+
+/* Hero Section */
+.hero-block {
+  padding: 50px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.badge {
+  display: inline-block;
+  background-color: #ffedd5;
+  color: #c2410c;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.hero-info h1 {
+  font-size: 36px;
+  color: #ffffff;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.description {
+  color: #cbd5e1;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.callout {
+  background: #1e293b;
+  border-left: 4px solid #f97316;
+  padding: 12px 16px;
+  border-radius: 4px;
+  font-weight: 600;
+  color: #fb923c;
+}
+
+.hero-media img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+/* Cards Wrapper & Section Cards */
+.cards-wrapper {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  padding-bottom: 60px;
+}
+
+.card-section {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+  padding: 30px;
+}
+
+.card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.step-num {
+  background-color: #f97316;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 8px;
+}
+
+.card-header h2 {
+  font-size: 20px;
+  color: #f8fafc;
+}
+
+/* Ingredient Tags List */
+.ingredient-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+  margin-bottom: 24px;
+}
+
+.ingredient-tags li {
+  background-color: #334155;
+  color: #e2e8f0;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  border: 1px solid #475569;
+}
+
+.ingredient-tags li strong {
+  color: #fb923c;
+}
+
+.alt-tags li strong {
+  color: #38bdf8;
+}
+
+/* Instructions */
+.instructions-box {
+  background-color: #0f172a;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.instructions-box h3 {
+  font-size: 15px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.instructions-box p {
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+/* Footer */
+.main-footer {
+  background-color: #1e293b;
+  border-top: 1px solid #334155;
+  text-align: center;
+  padding: 20px 0;
+  color: #94a3b8;
+  font-weight: 600;
+}
+
+/* Мобільна адаптивність */
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  </style>
+
+  
+<script src="./stopExecutionOnTimeout-f07739098a39bd4e74ddd974652dac904146f33fdc1ecab356e8c809a05faccb.js"></script>
+<script src="./iframeConsoleRunner-100b2a29d7a68d0f5c9eb0b3f9e63783410ea00dcab106def20a0ab3cf4a8804.js"></script>
+<script src="./iframeRuntimeErrors-4f205f2c14e769b448bcf477de2938c681660d5038bc464e3700256713ebe261.js"></script>
+</head>
+
+<body>
+  <!-- Header: Логотип + меню навігації -->
+<header class="main-header">
+  <div class="container header-flex">
+    <div class="brand-logo">
+      <span class="icon">🍕</span>
+      <span class="brand-name">Pizza Lab</span>
+    </div>
+    <nav class="nav-links">
+      <a href="https://cdpn.io/cpe/boomboom/index.html?key=index.html-229d442c-9eff-5eb5-8c02-82ca7c5cc722#hero">Про нас</a>
+      <a href="https://cdpn.io/cpe/boomboom/index.html?key=index.html-229d442c-9eff-5eb5-8c02-82ca7c5cc722#dough">Тісто</a>
+      <a href="https://cdpn.io/cpe/boomboom/index.html?key=index.html-229d442c-9eff-5eb5-8c02-82ca7c5cc722#filling">Начинка</a>
+  </nav></div>
+</header>
+
+<main class="main-content">
+  <!-- Hero: Головне зображення + привітальний текст -->
+  <section id="hero" class="hero-block">
+    <div class="container hero-grid">
+      <div class="hero-info">
+        <span class="badge">Рецепт дня</span>
+        <h1>Приготуємо смачнющу піцу!</h1>
+        <p class="description">
+          Тонка, соковита, м'яка, ніжна, тепла, ароматна - це все про неї, про піцу! Ідеальне поєднання продуктів: тягнеться сир і капає сік з помідорів - чи це не рай для гурмана? Пропоную вам приготувати піцу разом!
+        </p>
+        <div class="callout">
+          ✨ Побалуйте внутрішнього ласунчика
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="./photo-1513104890138-7c749659a591" alt="Свіжа гаряча піца на дерев&#39;яному столі">
+      </div>
+    </div>
+  </section>
+
+  <div class="container cards-wrapper">
+    <!-- Dough: Інгредієнти для тіста -->
+    <section id="dough" class="card-section">
+      <div class="card-header">
+        <span class="step-num">01</span>
+        <h2>Тобі знадобляться такі інгредієнти для приготування тіста:</h2>
+      </div>
+      
+      <ul class="ingredient-tags">
+        <li><strong>мука</strong> — 300 г</li>
+        <li><strong>вода</strong> — 220 мл</li>
+        <li><strong>сіль</strong> — 1 чайна ложка</li>
+        <li><strong>сухі дріжджі</strong> — 6 г</li>
+        <li><strong>оливкова олія</strong> — 2 столових ложки</li>
+      </ul>
+
+      <div class="instructions-box">
+        <h3>Покрокове приготування:</h3>
+        <p>Залий теплою водою дріжджі, посоли суміш, ретельно перемішай. До розчину дріжджів додай оливкову олію та муку. Заміси тісто. Постав тісто у тепле місце на півгодини, аби воно як слід піднялося.</p>
+      </div>
+    </section>
+
+    <!-- Filling: Інгредієнти
+  
+  
+</body>
+
+</html>--></div></main></body></html>
